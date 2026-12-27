@@ -1,0 +1,21 @@
+.author-card {
+    width: 250px;
+}
+
+.author-details > img {
+    width: 100%;
+}
+
+.author-actions {
+    margin-top: 10px;
+}
+
+.btn-favorite {
+    width: 100%;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.btn-favorite.active {
+    font-weight: bold;
+}

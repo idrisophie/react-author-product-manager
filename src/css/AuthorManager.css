@@ -1,0 +1,32 @@
+.authors-list {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 2px 2px gray;
+}
+
+.card > img {
+    width: 80%;
+}
+
+.search-authors {
+    margin-left:  50px;
+}
+
+.search-authors > fieldset > div {
+    display: flex;
+}
+
+.search-authors > fieldset > div > label {
+    min-width: 150px;
+    margin: 5px;
+}
+.search-authors > fieldset > div > input {
+    margin: 5px;
+}
